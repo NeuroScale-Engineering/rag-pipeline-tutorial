@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-pinecone
+langchain-text-splitters
+langchain-ollama
+pypdf
+sentence-transformers
+pinecone-client
+python-dotenv
